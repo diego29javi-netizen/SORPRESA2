@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Para Mi Linda Novia 🌻💗</title>
+
+    <!-- =========================================
+         FUENTES
+    ========================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- =========================================
+         CSS
+    ========================================== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         CONTENEDOR PRINCIPAL
+    ====================================================== -->
+
+    <main class="contenedor-principal">
+
+
+        <!-- =================================================
+             PANTALLA 0 — PORTADA
+        ================================================== -->
+
+        <section class="pantalla activa" id="pantalla0">
+
+            <div class="contenido portada">
+
+                <div class="decoracion-superior">
+                    🌻
+                </div>
+
+                <p class="etiqueta">
+                    UNA PEQUEÑA SORPRESA PARA TI
+                </p>
+
+                <h1>
+                    Para mi hermosa Pasita
+                    <span>💗</span>
+                </h1>
+
+                <p class="subtitulo">
+                    Hice este pequeño rincón pensando especialmente en ti.
+                </p>
+
+                <div class="corazon-decorativo">
+                    💗
+                </div>
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="1">
+
+                    Comenzar ✨
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 1 — MENSAJE
+        ================================================== -->
+
+        <section class="pantalla" id="pantalla1">
+
+            <div class="contenido">
+
+                <div class="icono-seccion">
+                    💌
+                </div>
+
+                <p class="etiqueta">
+                    ANTES DE CONTINUAR
+                </p>
+
+                <h2>
+                    Quiero decirte algo...
+                </h2>
+
+                <div class="carta">
+
+                    <p>
+                        A veces no hacen falta grandes cosas para
+                        recordarle a alguien lo importante que es.
+                    </p>
+
+                    <p>
+                        Por eso preparé este pequeño viaje digital
+                        para ti.
+                    </p>
+
+                    <p>
+                        No importa cómo haya comenzado tu día...
+                        espero que a partir de aquí encuentres
+                        aunque sea un pequeño motivo para sonreír.
+                    </p>
+
+                    <div class="firma">
+                        Con mucho cariño 💗
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="2">
+
+                    Continuar 🌷
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 2 — SENTIMIENTOS
+        ================================================== -->
+
+        <section class="pantalla" id="pantalla2">
+
+            <div class="contenido sentimientos-contenido">
+
+                <div class="icono-seccion">
+                    🌸
+                </div>
+
+                <p class="etiqueta">
+                    DIME CÓMO TE SIENTES
+                </p>
+
+                <h2>
+                    ¿Cómo está tu corazón hoy?
+                </h2>
+
+                <p class="texto-introduccion">
+                    No tienes que responder nada complicado.
+                    Simplemente elige lo que más se parezca
+                    a cómo te sientes.
+                </p>
+
+
+                <!-- =========================================
+                     BOTONES DE SENTIMIENTOS
+                ========================================== -->
+
+                <div class="sentimientos">
+
+                    <button
+                        type="button"
+                        class="sentimiento"
+                        data-mensaje="Entonces espero que esta página te haga sonreír un poquito. 💗">
+
+                        😊
+                        <span>Estoy feliz</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="sentimiento"
+                        data-mensaje="Está bien no sentirse bien todo el tiempo. Tómate tu tiempo. 🌷">
+
+                        😔
+                        <span>Estoy triste</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="sentimiento"
+                        data-mensaje="Respira un poquito. No tienes que resolver todo de una vez. 🤍">
+
+                        😣
+                        <span>Estoy cansada</span>
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="sentimiento"
+                        data-mensaje="Entonces hagamos que este pequeño viaje sea todavía más bonito. ✨">
+
+                        🥰
+                        <span>Estoy enamorada</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- =========================================
+                     RESPUESTA
+                ========================================== -->
+
+                <div
+                    id="respuestaSentimiento"
+                    class="respuesta-sentimiento">
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="3">
+
+                    Seguir 🌻
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 3 — LABERINTO
+        ================================================== -->
+
+        <section class="pantalla" id="pantalla3">
+
+            <div class="contenido laberinto-contenido">
+
+                <div class="icono-seccion">
+                    🧩
+                </div>
+
+                <p class="etiqueta">
+                    PEQUEÑO RETO
+                </p>
+
+                <h2>
+                    Encuentra el camino 💗
+                </h2>
+
+                <p class="texto-introduccion">
+                    Lleva el corazón hasta la meta.
+                    Puedes utilizar las flechas del teclado
+                    o los botones de abajo.
+                </p>
+
+
+                <!-- =========================================
+                     TABLERO
+                ========================================== -->
+
+                <div class="zona-laberinto">
+
+                    <div
+                        id="tableroLaberinto"
+                        class="tablero-laberinto">
+
+                        <!-- JavaScript crea el laberinto -->
+
+                    </div>
+
+
+                    <!-- =====================================
+                         JUGADOR
+                    ====================================== -->
+
+                    <div
+                        id="jugador"
+                        class="jugador">
+
+                        💗
+
+                    </div>
+
+
+                    <!-- =====================================
+                         META
+                    ====================================== -->
+
+                    <div
+                        id="metaLaberinto"
+                        class="meta-laberinto">
+
+                        🌻
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                     CONTROLES
+                ========================================== -->
+
+                <div class="controles-laberinto">
+
+                    <button
+                        type="button"
+                        class="control-movimiento"
+                        data-movimiento="arriba">
+
+                        ⬆️
+
+                    </button>
+
+
+                    <div class="fila-controles">
+
+                        <button
+                            type="button"
+                            class="control-movimiento"
+                            data-movimiento="izquierda">
+
+                            ⬅️
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="control-movimiento"
+                            data-movimiento="abajo">
+
+                            ⬇️
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="control-movimiento"
+                            data-movimiento="derecha">
+
+                            ➡️
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                     MENSAJE DE VICTORIA
+                ========================================== -->
+
+                <div
+                    id="mensajeLaberinto"
+                    class="mensaje-laberinto">
+
+                    <h3>
+                        ¡Llegaste! 🌻
+                    </h3>
+
+                    <p>
+                        A veces el camino puede ser complicado,
+                        pero siempre vale la pena seguir avanzando.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="4">
+
+                    Continuar ✨
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 4 — JARDÍN
+        ================================================== -->
+
+        <section class="pantalla" id="pantalla4">
+
+            <div class="contenido jardin-contenido">
+
+                <p class="etiqueta">
+                    🌻 UN JARDÍN PARA TI
+                </p>
+
+                <h2>
+                    Un pequeño jardín para mi linda novia
+                </h2>
+
+                <p class="subtitulo">
+                    Por ahora estas flores son digitales,
+                    pero si me permites estar 5 minutos con tigo,
+                    te las entregare las flores mas hermosas
+                    de manera presencial. 💗
+                </p>
+
+
+                <!-- =========================================
+                     JARDÍN
+                ========================================== -->
+
+                <div class="jardin">
+
+                    <!-- GIRASOL 1 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-1"
+                        data-mensaje="Este girasol es para recordarte que siempre puedes volver a buscar un poquito de luz. 🌻"
+                        aria-label="Girasol 1">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+
+
+                    <!-- GIRASOL 2 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-2"
+                        data-mensaje="Hay personas que hacen que los días grises tengan un poquito más de color. 🌻"
+                        aria-label="Girasol 2">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+
+
+                    <!-- GIRASOL 3 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-3"
+                        data-mensaje="Que nunca te falten razones para florecer. 🌻💗"
+                        aria-label="Girasol 3">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+
+
+                    <!-- GIRASOL 4 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-4"
+                        data-mensaje="Este pequeño jardín todavía tiene un lugar reservado para ti. 💛"
+                        aria-label="Girasol 4">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+
+
+                    <!-- GIRASOL 5 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-5"
+                        data-mensaje="Si pudiera convertir todos mis buenos deseos en flores, tendría un jardín enorme para ti. 🌻"
+                        aria-label="Girasol 5">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+
+
+                    <!-- GIRASOL 6 -->
+
+                    <button
+                        type="button"
+                        class="girasol girasol-6"
+                        data-mensaje="Y este último girasol guarda un pequeño deseo: que seas feliz. 🌻💗"
+                        aria-label="Girasol 6">
+
+                        <span class="flor">
+
+                            <span class="petalos">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </span>
+
+                            <span class="centro-flor"></span>
+
+                        </span>
+
+                        <span class="tallo"></span>
+
+                        <span class="hoja hoja-izquierda"></span>
+                        <span class="hoja hoja-derecha"></span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- =========================================
+                     MENSAJE DEL GIRASOL
+                ========================================== -->
+
+                <div
+                    id="mensajeGirasol"
+                    class="mensaje-girasol">
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="5">
+
+                    Hay algo más... 🌙
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 5 — CARTA
+        ================================================== -->
+
+        <section class="pantalla" id="pantalla5">
+
+            <div class="contenido carta-final-contenido">
+
+                <div class="icono-seccion">
+                    💌
+                </div>
+
+                <p class="etiqueta">
+                    UNA ÚLTIMA COSA
+                </p>
+
+                <h2>
+                    Una carta para ti
+                </h2>
+
+
+                <div class="carta carta-especial">
+
+                    <p>
+                        Amor...
+                    </p>
+
+                    <p>
+                        Se que esta carta no corregira el cansancio
+                        que sientes, pero al menos quiero que te 
+                        haga feliz.
+                    </p>
+
+                    <p>
+                        Cada pagina que veas es un algo interactiva
+                        asi que divierte averiguando como funciona. jeje
+                        
+
+                    <p>
+                        Espero que cuando llegues al final
+                        recuerdes que hay personas que desean
+                        verte bien y que quieren que tus días
+                        tengan un poquito más de luz.
+                    </p>
+
+                    <p>
+                        Gracias por existir y por ser tú.
+                    </p>
+
+                    <div class="firma">
+                        🌻 Con cariño 
+                        tu pedasito de estres 💗
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    data-siguiente="6">
+
+                    Pide un deseo ✨
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PANTALLA 6 — CIELO ESTRELLADO
+        ================================================== -->
+
+        <section
+            class="pantalla pantalla-cielo"
+            id="pantalla6">
+
+            <!-- =============================================
+                 FONDO DEL CIELO
+            ============================================== -->
+
+            <div
+                id="cieloEstrellado"
+                class="cielo-estrellado">
+
+                <!-- JavaScript coloca aquí las estrellas -->
+
+
+                <!-- =========================================
+                     MENSAJE PRINCIPAL
+                ========================================== -->
+
+                <div
+                    id="mensajeCielo"
+                    class="mensaje-cielo">
+
+                    <h2>
+                        
+                        Pide un deseo
+                    </h2>
+
+                    <p>
+                        Cierra los ojos por un momento,
+                        piensa en algo que quieras de corazón...
+                    </p>
+
+                    <p>
+                        Espero que de 
+                        todo corazón 
+                        se cumpla tu deseo. 🌙
+                    </p>
+
+                </div>
+
+
+                <!-- =========================================
+                     CONSTELACIÓN
+                ========================================== -->
+
+                <div
+                    id="constelacionGeminis"
+                    class="constelacion-geminis">
+
+                    <!-- JavaScript crea la constelación -->
+
+                </div>
+
+
+                <!-- =========================================
+                     MENSAJE GÉMINIS
+                ========================================== -->
+
+                <div
+                    id="mensajeGeminis"
+                    class="mensaje-geminis">
+
+                    <p>
+                        Y cuando estés lista,
+                        pide tu deseo. 🌠
+                    </p>
+
+                </div>
+
+
+                <!-- =========================================
+                     ESPERA
+                ========================================== -->
+
+                <div
+                    id="esperaEstrellas"
+                    class="espera-estrellas">
+
+                    <p>
+                        recuerda sonreir, que tu sonrisa es
+                        la mas hermosas del mundo.
+                
+                    </p>
+
+                </div>
+
+
+                <!-- =========================================
+                     DESEO FINAL
+                ========================================== -->
+
+                <div
+                    id="deseoFinal"
+                    class="deseo-final">
+
+                    <div class="corazon-cielo">
+                        💗
+                    </div>
+
+                    <p>
+                        Espero que lo que deseas se te cumpla
+                    </p>
+
+                    <p>
+                        porque tu te mereces todo lo bonito 
+                        de este mundo 
+                        
+                    </p>
+
+                </div>
+
+
+                <!-- =========================================
+                     DESPEDIDA
+                ========================================== -->
+
+                <div
+                    id="mensajeDespedida"
+                    class="mensaje-despedida">
+
+                    <p>
+                        Gracias por llegar hasta aquí. 🌻
+                    </p>
+
+                    <p>
+                        Espero que hayas sonreído aunque sea
+                        un poquito, te amo mi linda mujercita 
+                    </p>
+
+                    <strong>
+                        💗 Fin 💗
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
